@@ -1,0 +1,99 @@
+{
+  "htmlLang": "en",
+  "prefix": "",
+  "eventsFile": "events.json",
+  "slugPrefix": "days-until-",
+  "aboutSlug": "about",
+  "privacySlug": "privacy",
+  "months": ["January","February","March","April","May","June","July","August","September","October","November","December"],
+  "monthsShort": ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],
+  "days": ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
+  "dateLong": "{dow}, {month} {d}, {yyyy}",
+  "dateShort": "{mon} {d}, {yyyy}",
+  "dateNoYear": "{month} {d}",
+  "unit": { "day": "day", "days": "days", "week": "week", "weeks": "weeks", "sleep": "sleep", "sleeps": "sleeps" },
+  "cdLabels": ["days","hours","minutes","seconds"],
+  "ui": {
+    "countdowns": "Countdowns", "tools": "Date tools", "home": "Home", "about": "About", "privacy": "Privacy", "today": "Today!",
+    "updated": "Page updated {date}. Countdowns run live in your browser using your local time.",
+    "otherLangLabel": "Norsk", "otherLangPath": "no/"
+  },
+  "home": {
+    "title": "{site} - How Many Days Until? Holiday Countdowns & Date Calculators",
+    "desc": "Live countdowns showing how many days until Christmas, Halloween, Easter, Thanksgiving and every major holiday, plus free date calculators.",
+    "h1": "How many days until&hellip;?",
+    "tagline": "Live countdowns to every holiday, plus free date calculators.",
+    "nextUp": "Next up: {link} in <strong>{days}</strong>.",
+    "countdownsH": "Upcoming holidays &amp; events",
+    "toolsH": "Free date calculators"
+  },
+  "event": {
+    "h1": "How many days until {name}?",
+    "lead": "As of {today}, there are <strong>{days}</strong> until {name} {yyyy}, which falls on <strong>{date}</strong>.",
+    "leadToday": "Today, {date}, is {name}! The next one after this is on {next}.",
+    "todayText": "It's {name} today!",
+    "tableH": "{cname} dates for the next few years",
+    "thYear": "Year", "thDate": "Date", "thDow": "Day of the week",
+    "faqH": "Frequently asked questions",
+    "q1": "What day is {cname} {yyyy}?",
+    "a1": "{cname} {yyyy} falls on {date}.",
+    "q2": "How many days until {name}?",
+    "a2": "There are {days} until {name}, or {weeks} and {rem}. That is {sleeps} for anyone counting down with kids!",
+    "a2today": "It is {name} today.",
+    "q3": "How is the date of {name} decided?",
+    "moreH": "More countdowns",
+    "toolsH": "Date calculators",
+    "title": "How Many Days Until {cname} {yyyy}? ({n} Days) - Live Countdown",
+    "titleToday": "It's {cname} Today! Next {cname} Countdown",
+    "desc": "Live countdown to {name} {yyyy}. There are {n} days until {name} ({date}). See the date for the next 5 years."
+  },
+  "rules": {
+    "fixed": "{cname} is on {month} {d} every year, so the date stays the same but the day of the week changes.",
+    "nth": "{cname} falls on the {ord} {weekday} of {month}, so the date changes from year to year.",
+    "ord": { "1": "first", "2": "second", "3": "third", "4": "fourth", "-1": "last" }
+  },
+  "toolPage": { "title": "{name} - Free & Instant | {site}", "otherH": "Other date tools", "upcomingH": "Upcoming countdowns" },
+  "tools": [
+    { "slug": "days-between-dates", "name": "Days Between Dates Calculator",
+      "desc": "Count the exact number of days, weeks, months and years between any two dates. Free and instant.",
+      "form": "<form data-tool='between' class='tool'><label>Start date <input type='date' name='a' data-today required></label><label>End date <input type='date' name='b' required></label><label class='check'><input type='checkbox' name='inc'> Include the end date (add 1 day)</label></form>",
+      "text": "<p>Enter two dates to see how many days separate them. The calculator also breaks the gap down into weeks and into years, months and days, which is handy for project deadlines, pregnancy and due-date planning, notice periods and anniversaries.</p><p>By default the start date is counted and the end date is not, which matches how most people count durations (for example, Monday to Friday is 4 days). Tick <em>Include the end date</em> if you need both days counted.</p>" },
+    { "slug": "age-calculator", "name": "Age Calculator",
+      "desc": "Find your exact age in years, months and days, plus total days lived and a countdown to your next birthday.",
+      "form": "<form data-tool='age' class='tool'><label>Date of birth <input type='date' name='dob' required></label><label>Age on this date <input type='date' name='on' data-today required></label></form>",
+      "text": "<p>Enter a date of birth to get an exact age in years, months and days, along with the total number of weeks and days lived and how long it is until the next birthday.</p><p>Change the second date to find out how old someone was, or will be, on any day, such as a wedding, graduation or retirement date.</p>" },
+    { "slug": "add-days-to-date", "name": "Add or Subtract Days from a Date",
+      "desc": "Add or subtract days, weeks, months or years from any date to find the resulting date and weekday.",
+      "form": "<form data-tool='add' class='tool'><label>Start date <input type='date' name='a' data-today required></label><div class='row'><label>Operation <select name='op'><option value='1'>Add</option><option value='-1'>Subtract</option></select></label><label>Amount <input type='number' name='n' value='30' min='0' step='1' required></label><label>Unit <select name='unit'><option value='d'>Days</option><option value='w'>Weeks</option><option value='m'>Months</option><option value='y'>Years</option></select></label></div></form>",
+      "text": "<p>Need to know the date 90 days from today, or 6 weeks ago? Pick a start date, choose add or subtract, and the result appears instantly with its day of the week.</p><p>When adding months, dates that do not exist (such as February 30) are moved to the last day of that month.</p>" },
+    { "slug": "business-days-calculator", "name": "Business Days Calculator",
+      "desc": "Count working days (Monday to Friday) between two dates, excluding weekends.",
+      "form": "<form data-tool='business' class='tool'><label>Start date <input type='date' name='a' data-today required></label><label>End date <input type='date' name='b' required></label></form>",
+      "text": "<p>Count the number of weekdays between two dates, counting both the start and end dates. Weekends (Saturday and Sunday) are excluded.</p><p>Public holidays are not removed automatically, so subtract any holidays that fall in your range. See the countdown pages for upcoming holiday dates.</p>" }
+  ],
+  "about": {
+    "title": "About {site}",
+    "desc": "About {site}, a free site with holiday countdowns and date calculators.",
+    "html": "<h1>About {site}</h1><p>{site} is a free website that answers one simple question: <em>how long until&hellip;?</em> Every countdown runs live in your browser, and the pages are refreshed automatically every day.</p><p>We also offer free date calculators for counting days between dates, working out ages, adding days to a date and counting business days.</p><p>Questions or suggestions? Email <a href='mailto:{email}'>{email}</a>.</p>"
+  },
+  "privacy": {
+    "title": "Privacy Policy - {site}",
+    "desc": "Privacy policy for {site}.",
+    "html": "<h1>Privacy Policy</h1><p>Last updated: {date}</p><p>{site} does not ask you to create an account and does not collect personal information through its calculators. All calculations happen in your browser and are not sent to us.</p><h2>Advertising and cookies</h2><p>This site may show ads served by third parties such as Google. These vendors may use cookies to serve ads based on your previous visits to this and other websites. Google's use of advertising cookies enables it and its partners to serve ads based on your visits to this site and/or other sites on the internet. You can opt out of personalized advertising by visiting <a href='https://www.google.com/settings/ads' rel='nofollow'>Google Ads Settings</a> or <a href='https://www.aboutads.info' rel='nofollow'>www.aboutads.info</a>.</p><h2>Hosting</h2><p>This site is hosted on GitHub Pages, which may log basic technical information such as IP addresses for security purposes.</p><h2>Contact</h2><p>Questions about this policy can be sent to <a href='mailto:{email}'>{email}</a>.</p>"
+  },
+  "js": {
+    "locale": "en-US",
+    "day": ["day","days"], "week": ["week","weeks"], "month": ["month","months"], "year": ["year","years"],
+    "weeksDays": "{w} and {d}", "ymd": "{y}, {m}, {d}", "ymdAnd": "{y}, {m} and {d}",
+    "endBefore": "(The end date is before the start date.)",
+    "dobAfter": "The date of birth is after the second date.",
+    "ageTotal": "That is {days} or {weeks}.",
+    "nextBday": "Next birthday in {n} ({date}).",
+    "happy": "Happy birthday!",
+    "addResult": "{n} {dir} {date}.", "before": "before", "after": "after",
+    "bizDay": ["business day","business days"], "offDay": ["weekend day","weekend days"],
+    "calDay": ["calendar day","calendar days"], "holiday": ["holiday","holidays"],
+    "bizNote": "{off} excluded, out of {total} (start and end dates included).",
+    "holidays": ""
+  }
+}

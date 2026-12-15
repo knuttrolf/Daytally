@@ -4,7 +4,7 @@
   var el = document.querySelector('.countdown');
   if (!el) return;
   var dates = el.getAttribute('data-dates').split(',');
-  var name = el.getAttribute('data-name');
+  var todayText = el.getAttribute('data-today-text');
 
   function parse(s) { var p = s.split('-'); return new Date(+p[0], +p[1] - 1, +p[2]); }
   function set(cls, v) { var b = el.querySelector(cls); if (b) b.textContent = v; }
@@ -23,7 +23,7 @@
       el.innerHTML = '';
       var p = document.createElement('p');
       p.className = 'today';
-      p.textContent = "It's " + name + ' today!';
+      p.textContent = todayText;
       el.appendChild(p);
       return;
     }

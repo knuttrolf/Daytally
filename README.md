@@ -8,8 +8,10 @@ from ads once you're approved for Google AdSense.
 
 | File | What it does |
 |---|---|
-| `site.config.json` | Site name, web address, AdSense ID, contact email: **edit this first** |
-| `events.json` | The holidays. Add more by copying an entry |
+| `site.config.json` | Site name, web address, AdSense ID, Google verification code, contact email |
+| `events.json` | English holidays. Add more by copying an entry |
+| `events-no.json` | Norwegian holidays (the Norwegian section lives at `/no/`) |
+| `lang/en.json`, `lang/no.json` | All visible text for each language, including the calculators |
 | `build.ps1` | Builds every page into `_site/` |
 | `assets/` | Styling, live countdown script, calculator script |
 | `.github/workflows/build.yml` | Rebuilds and publishes the site every day automatically |
