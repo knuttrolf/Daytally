@@ -37,5 +37,17 @@
     "blurb": "Farsdag feires i Norge andre søndag i november. Da får pappa ofte frokost på senga, kort og en liten gave." },
   { "slug": "black-friday", "name": "Black Friday", "rule": "nth", "month": 11, "weekday": "Thursday", "n": 4, "offset": 1,
     "ruleText": "Black Friday er dagen etter amerikansk Thanksgiving (fjerde torsdag i november), så den faller mellom 23. og 29. november.",
-    "blurb": "Black Friday er årets største salgsdag, også i Norge, med store rabatter i butikker og nettbutikker. Mange butikker har tilbud hele uka." }
+    "blurb": "Black Friday er årets største salgsdag, også i Norge, med store rabatter i butikker og nettbutikker. Mange butikker har tilbud hele uka." },
+  { "slug": "lonning", "name": "lønning", "rule": "monthly", "day": 20, "tpl": "payday",
+    "ruleText": "De fleste arbeidsgivere betaler ut lønn virkedagen før hvis lønningsdagen er en lørdag, søndag eller rød dag. Datoene her er justert for det. I desember betaler mange lønn tidligere, før jul, så sjekk arbeidsavtalen eller lønnsslippen din.",
+    "blurb": "Nedtellingen viser lønning den 20. i måneden, som er vanlig i mange bedrifter. Ansatte i staten og mange kommuner får lønn den 12. Får du lønn en annen dag, finner du egne nedtellinger for den 12., 15. og 25. lenger ned." },
+  { "slug": "lonning-den-12", "name": "lønning den 12.", "rule": "monthly", "day": 12, "tpl": "payday",
+    "ruleText": "Hvis den 12. er en lørdag, søndag eller rød dag, kommer lønnen vanligvis virkedagen før. Datoene her er justert for det.",
+    "blurb": "Ansatte i staten og mange kommuner får lønn den 12. hver måned. Nedtellingen viser hvor lenge det er til neste lønningsdag." },
+  { "slug": "lonning-den-15", "name": "lønning den 15.", "rule": "monthly", "day": 15, "tpl": "payday",
+    "ruleText": "Hvis den 15. er en lørdag, søndag eller rød dag, kommer lønnen vanligvis virkedagen før. Datoene her er justert for det.",
+    "blurb": "Får du lønn den 15.? Nedtellingen viser hvor mange dager det er til neste lønningsdag." },
+  { "slug": "lonning-den-25", "name": "lønning den 25.", "rule": "monthly", "day": 25, "tpl": "payday",
+    "ruleText": "Hvis den 25. er en lørdag, søndag eller rød dag, kommer lønnen vanligvis virkedagen før. Datoene her er justert for det. I desember kommer lønnen ofte før jul.",
+    "blurb": "Mange bedrifter betaler lønn den 25. hver måned. Nedtellingen viser hvor mange dager det er til neste lønningsdag." }
 ]
