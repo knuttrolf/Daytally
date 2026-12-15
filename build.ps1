@@ -83,8 +83,32 @@ function Get-EventDate($ev, [int]$y) {
     }
 }
 
+function Test-NoHoliday($d) {
+    # Norwegian public holidays (red days) that can fall on a weekday
+    $md = $d.Month * 100 + $d.Day
+    if (@(101, 501, 517, 1225, 1226) -contains $md) { return $true }
+    $diff = ($d - (Get-Easter $d.Year)).Days
+    return (@(-3, -2, 1, 39, 50) -contains $diff)
+}
+
+function Get-PayDate($ev, [int]$y, [int]$m) {
+    # Payday: given day of month; if weekend or red day, paid the working day before
+    $d = [DateTime]::new($y, $m, [math]::Min([int]$ev.day, [DateTime]::DaysInMonth($y, $m)))
+    while ($d.DayOfWeek -eq [DayOfWeek]::Saturday -or $d.DayOfWeek -eq [DayOfWeek]::Sunday -or (Test-NoHoliday $d)) { $d = $d.AddDays(-1) }
+    return $d
+}
+
 function Get-Occurrences($ev, [int]$count) {
     $list = @(); $y = $now.Year
+    if ($ev.rule -eq 'monthly') {
+        $m = $now.Month
+        while ($list.Count -lt $count) {
+            $d = Get-PayDate $ev $y $m
+            if ($d -ge $now) { $list += $d }
+            $m++; if ($m -gt 12) { $m = 1; $y++ }
+        }
+        return $list
+    }
     while ($list.Count -lt $count) {
         $d = Get-EventDate $ev $y
         if ($d -ge $now) { $list += $d }
@@ -222,12 +246,16 @@ $(ToolLinks '')
     Write-Page $P (T $L.home.title @{ site = $site }) $L.home.desc $homeBody '' '' 1.0
 
     # ---------- countdown pages ----------
-    $E = $L.event
     foreach ($it in $items) {
         $ev = $it.ev; $d = $it.next; $days = $it.days; $yr = $d.Year
+        # page text: language defaults, with optional per-event overrides in "tpl"
+        $E = $L.event.PSObject.Copy()
+        if ($ev.tpl) { foreach ($tp in $L.eventTpl.([string]$ev.tpl).PSObject.Properties) { $E | Add-Member -Force NoteProperty $tp.Name $tp.Value } }
         $weeks = [int][math]::Floor($days / 7); $rem = $days % 7
         $dates = ($it.occ | ForEach-Object { IsoDate $_ }) -join ','
-        $rows = ($it.occ | ForEach-Object { "<tr><td>$($_.Year)</td><td>$(Enc (FmtDate $_ $L.dateNoYear))</td><td>$(Enc $L.days[[int]$_.DayOfWeek])</td></tr>" }) -join "`n"
+        $rows = ($it.occ | ForEach-Object {
+            $c1 = if ($ev.rule -eq 'monthly') { (Cap $L.months[$_.Month - 1]) + ' ' + $_.Year } else { $_.Year }
+            "<tr><td>$(Enc $c1)</td><td>$(Enc (FmtDate $_ $L.dateNoYear))</td><td>$(Enc $L.days[[int]$_.DayOfWeek])</td></tr>" }) -join "`n"
         $others = ($items | Where-Object { $_.ev.slug -ne $ev.slug } | Select-Object -First 8 | ForEach-Object { Card $_ }) -join "`n"
 
         # $h = values for HTML text (encoded); $r = raw values for title/description

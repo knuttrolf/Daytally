@@ -1,0 +1,118 @@
+{
+  "htmlLang": "nb",
+  "prefix": "no/",
+  "eventsFile": "events-no.json",
+  "slugPrefix": "dager-til-",
+  "aboutSlug": "om",
+  "privacySlug": "personvern",
+  "months": ["januar","februar","mars","april","mai","juni","juli","august","september","oktober","november","desember"],
+  "monthsShort": ["jan.","feb.","mars","apr.","mai","juni","juli","aug.","sep.","okt.","nov.","des."],
+  "days": ["søndag","mandag","tirsdag","onsdag","torsdag","fredag","lørdag"],
+  "dateLong": "{dow} {d}. {month} {yyyy}",
+  "dateShort": "{d}. {mon} {yyyy}",
+  "dateNoYear": "{d}. {month}",
+  "unit": { "day": "dag", "days": "dager", "week": "uke", "weeks": "uker", "sleep": "natt", "sleeps": "netter" },
+  "cdLabels": ["dager","timer","minutter","sekunder"],
+  "ui": {
+    "countdowns": "Nedtellinger", "tools": "Datoverktøy", "home": "Hjem", "about": "Om oss", "privacy": "Personvern", "today": "I dag!",
+    "updated": "Siden ble oppdatert {date}. Nedtellingene går live i nettleseren din etter lokal tid.",
+    "otherLangLabel": "English", "otherLangPath": ""
+  },
+  "home": {
+    "title": "Hvor mange dager er det til? Nedtelling til jul, 17. mai og påske | {site}",
+    "desc": "Se hvor mange dager det er til jul, 17. mai, påske, sankthans og andre høytider, med live nedtelling. Pluss gratis datokalkulatorer og arbeidsdager med røde dager.",
+    "h1": "Hvor mange dager er det til&hellip;?",
+    "tagline": "Live nedtelling til alle høytider og merkedager, pluss gratis datokalkulatorer.",
+    "nextUp": "Neste: {link} om <strong>{days}</strong>.",
+    "countdownsH": "Kommende høytider og merkedager",
+    "toolsH": "Gratis datokalkulatorer"
+  },
+  "event": {
+    "h1": "Hvor mange dager er det til {name}?",
+    "lead": "Per {today} er det <strong>{days}</strong> til {name} {yyyy}, som er <strong>{date}</strong>.",
+    "leadToday": "I dag, {date}, er det {name}! Neste gang er {next}.",
+    "todayText": "Det er {name} i dag!",
+    "tableH": "Datoer for {name} de neste årene",
+    "thYear": "År", "thDate": "Dato", "thDow": "Ukedag",
+    "faqH": "Ofte stilte spørsmål",
+    "q1": "Hvilken dag er {name} {yyyy}?",
+    "a1": "{cname} {yyyy} er {date}.",
+    "q2": "Hvor mange dager er det til {name}?",
+    "a2": "Det er {days} til {name}, altså {weeks} og {rem}. Det blir {sleeps} å sove for alle som teller ned sammen med barna!",
+    "a2today": "Det er {name} i dag.",
+    "q3": "Hvordan bestemmes datoen for {name}?",
+    "moreH": "Flere nedtellinger",
+    "toolsH": "Datokalkulatorer",
+    "title": "Hvor mange dager er det til {name}? ({n} dager) - Nedtelling {yyyy}",
+    "titleToday": "Det er {name} i dag! Nedtelling til neste {name}",
+    "desc": "Se nøyaktig hvor mange dager det er til {name} {yyyy}: {n} dager igjen ({date}). Med live nedtelling og datoene for de neste fem årene."
+  },
+  "eventTpl": {
+    "payday": {
+      "h1": "Hvor lenge er det til {name}?",
+      "lead": "Per {today} er det <strong>{days}</strong> til neste {name}, som er <strong>{date}</strong>.",
+      "leadToday": "I dag, {date}, er det lønningsdag! Neste lønningsdag er {next}.",
+      "todayText": "Det er lønningsdag i dag!",
+      "tableH": "Lønningsdager de neste månedene",
+      "thYear": "Måned",
+      "q1": "Når er neste {name}?",
+      "a1": "Neste lønningsdag er {date}.",
+      "q2": "Hvor lenge er det til {name}?",
+      "a2": "Det er {days} til {name}, altså {weeks} og {rem}. Hold ut!",
+      "a2today": "Lønningen kommer i dag.",
+      "q3": "Hva skjer hvis lønningsdagen er en helg eller rød dag?",
+      "title": "Hvor lenge er det til {name}? {n} dager igjen ({date})",
+      "titleToday": "Det er lønningsdag i dag! Se når neste {name} er",
+      "desc": "Hvor mange dager er det til {name}? {n} dager igjen, neste lønningsdag er {date}. Live nedtelling og lønningsdatoene for de neste seks månedene."
+    }
+  },
+  "rules": {
+    "fixed": "{cname} er {d}. {month} hvert år. Datoen er alltid den samme, men ukedagen endrer seg fra år til år.",
+    "nth": "{cname} er {ord} {weekday} i {month}, så datoen endrer seg fra år til år.",
+    "ord": { "1": "første", "2": "andre", "3": "tredje", "4": "fjerde", "-1": "siste" }
+  },
+  "toolPage": { "title": "{name} - gratis og enkelt | {site}", "otherH": "Andre datoverktøy", "upcomingH": "Kommende nedtellinger" },
+  "tools": [
+    { "slug": "arbeidsdager", "name": "Arbeidsdager-kalkulator med røde dager",
+      "desc": "Regn ut antall arbeidsdager mellom to datoer. Helger og norske helligdager (røde dager) trekkes fra automatisk.",
+      "form": "<form data-tool='business' class='tool'><label>Fra dato <input type='date' name='a' data-today required></label><label>Til dato <input type='date' name='b' required></label></form>",
+      "text": "<p>Velg to datoer for å se hvor mange arbeidsdager det er mellom dem. Både start- og sluttdato regnes med. Lørdager og søndager trekkes fra, og det samme gjør alle norske helligdager som faller på en hverdag.</p><p>Disse røde dagene trekkes fra automatisk: 1. nyttårsdag, skjærtorsdag, langfredag, 2. påskedag, 1. mai, 17. mai, Kristi himmelfartsdag, 2. pinsedag, 1. juledag og 2. juledag. Julaften og nyttårsaften er ikke offisielle helligdager, så de regnes som vanlige arbeidsdager.</p><p>Kalkulatoren passer for å regne ut leveringstid, oppsigelsestid, saksbehandlingstid og frister.</p>" },
+    { "slug": "dager-mellom-datoer", "name": "Dager mellom to datoer",
+      "desc": "Regn ut nøyaktig hvor mange dager, uker, måneder og år det er mellom to datoer. Gratis og umiddelbart.",
+      "form": "<form data-tool='between' class='tool'><label>Fra dato <input type='date' name='a' data-today required></label><label>Til dato <input type='date' name='b' required></label><label class='check'><input type='checkbox' name='inc'> Ta med sluttdatoen (legg til 1 dag)</label></form>",
+      "text": "<p>Skriv inn to datoer for å se hvor mange dager det er mellom dem. Kalkulatoren viser også svaret i uker, og i år, måneder og dager. Det er nyttig for frister, termin, oppsigelsestid og jubileer.</p><p>Som standard regnes startdatoen med, men ikke sluttdatoen. Fra mandag til fredag blir da 4 dager. Kryss av for <em>Ta med sluttdatoen</em> hvis begge dagene skal telles.</p>" },
+    { "slug": "alderskalkulator", "name": "Alderskalkulator",
+      "desc": "Finn nøyaktig alder i år, måneder og dager, hvor mange dager du har levd og hvor lenge det er til neste bursdag.",
+      "form": "<form data-tool='age' class='tool'><label>Fødselsdato <input type='date' name='dob' required></label><label>Alder på denne datoen <input type='date' name='on' data-today required></label></form>",
+      "text": "<p>Skriv inn en fødselsdato for å se nøyaktig alder i år, måneder og dager, hvor mange uker og dager som er levd, og hvor lenge det er til neste bursdag.</p><p>Endre den andre datoen for å se hvor gammel noen var, eller blir, på en bestemt dag, for eksempel et bryllup, konfirmasjon eller pensjonsdato.</p>" },
+    { "slug": "legg-til-dager", "name": "Legg til eller trekk fra dager",
+      "desc": "Legg til eller trekk fra dager, uker, måneder eller år fra en dato og se hvilken dato og ukedag det blir.",
+      "form": "<form data-tool='add' class='tool'><label>Startdato <input type='date' name='a' data-today required></label><div class='row'><label>Regneart <select name='op'><option value='1'>Legg til</option><option value='-1'>Trekk fra</option></select></label><label>Antall <input type='number' name='n' value='30' min='0' step='1' required></label><label>Enhet <select name='unit'><option value='d'>Dager</option><option value='w'>Uker</option><option value='m'>Måneder</option><option value='y'>År</option></select></label></div></form>",
+      "text": "<p>Lurer du på hvilken dato det er om 90 dager, eller hva datoen var for 6 uker siden? Velg en startdato, legg til eller trekk fra, så ser du svaret med en gang, sammen med ukedagen.</p><p>Når du legger til måneder og datoen ikke finnes (for eksempel 30. februar), brukes siste dag i måneden.</p>" }
+  ],
+  "about": {
+    "title": "Om {site}",
+    "desc": "Om {site}, et gratis nettsted med nedtellinger og datokalkulatorer.",
+    "html": "<h1>Om {site}</h1><p>{site} er et gratis nettsted som svarer på ett enkelt spørsmål: <em>hvor lenge er det til&hellip;?</em> Alle nedtellingene går live i nettleseren din, og sidene oppdateres automatisk hver dag.</p><p>Vi har også gratis datokalkulatorer for arbeidsdager med røde dager, dager mellom datoer, alder og for å legge til dager på en dato.</p><p>Spørsmål eller forslag? Send e-post til <a href='mailto:{email}'>{email}</a>.</p>"
+  },
+  "privacy": {
+    "title": "Personvernerklæring - {site}",
+    "desc": "Personvernerklæring for {site}.",
+    "html": "<h1>Personvernerklæring</h1><p>Sist oppdatert: {date}</p><p>{site} krever ingen konto og samler ikke inn personopplysninger gjennom kalkulatorene. Alle beregninger skjer i nettleseren din og sendes ikke til oss.</p><h2>Annonser og informasjonskapsler</h2><p>Nettstedet kan vise annonser fra tredjeparter som Google. Disse kan bruke informasjonskapsler (cookies) for å vise annonser basert på dine tidligere besøk på dette og andre nettsteder. Googles bruk av annonsecookies gjør det mulig for Google og partnerne deres å vise annonser basert på besøkene dine her og på andre nettsteder. Du kan reservere deg mot tilpassede annonser i <a href='https://www.google.com/settings/ads' rel='nofollow'>Googles annonseinnstillinger</a>.</p><h2>Drift</h2><p>Nettstedet driftes på GitHub Pages, som kan logge teknisk informasjon som IP-adresser av sikkerhetshensyn.</p><h2>Kontakt</h2><p>Spørsmål om personvern kan sendes til <a href='mailto:{email}'>{email}</a>.</p>"
+  },
+  "js": {
+    "locale": "nb-NO",
+    "day": ["dag","dager"], "week": ["uke","uker"], "month": ["måned","måneder"], "year": ["år","år"],
+    "weeksDays": "{w} og {d}", "ymd": "{y}, {m}, {d}", "ymdAnd": "{y}, {m} og {d}",
+    "endBefore": "(Sluttdatoen er før startdatoen.)",
+    "dobAfter": "Fødselsdatoen er etter den andre datoen.",
+    "ageTotal": "Det er {days} eller {weeks}.",
+    "nextBday": "Neste bursdag er om {n} ({date}).",
+    "happy": "Gratulerer med dagen!",
+    "addResult": "{n} {dir} {date}.", "before": "før", "after": "etter",
+    "bizDay": ["arbeidsdag","arbeidsdager"], "offDay": ["fridag","fridager"],
+    "calDay": ["kalenderdag","kalenderdager"], "holiday": ["helligdag","helligdager"],
+    "bizNote": "{off} trukket fra (helger og {hol}), av totalt {total}. Start- og sluttdato er tatt med.",
+    "holidays": "no"
+  }
+}
