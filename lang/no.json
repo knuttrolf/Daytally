@@ -47,6 +47,25 @@
     "titleToday": "Det er {name} i dag! Nedtelling til neste {name}",
     "desc": "Se nøyaktig hvor mange dager det er til {name} {yyyy}: {n} dager igjen ({date}). Med live nedtelling og datoene for de neste fem årene."
   },
+  "eventTpl": {
+    "payday": {
+      "h1": "Hvor lenge er det til {name}?",
+      "lead": "Per {today} er det <strong>{days}</strong> til neste {name}, som er <strong>{date}</strong>.",
+      "leadToday": "I dag, {date}, er det lønningsdag! Neste lønningsdag er {next}.",
+      "todayText": "Det er lønningsdag i dag!",
+      "tableH": "Lønningsdager de neste månedene",
+      "thYear": "Måned",
+      "q1": "Når er neste {name}?",
+      "a1": "Neste lønningsdag er {date}.",
+      "q2": "Hvor lenge er det til {name}?",
+      "a2": "Det er {days} til {name}, altså {weeks} og {rem}. Hold ut!",
+      "a2today": "Lønningen kommer i dag.",
+      "q3": "Hva skjer hvis lønningsdagen er en helg eller rød dag?",
+      "title": "Hvor lenge er det til {name}? {n} dager igjen ({date})",
+      "titleToday": "Det er lønningsdag i dag! Se når neste {name} er",
+      "desc": "Hvor mange dager er det til {name}? {n} dager igjen, neste lønningsdag er {date}. Live nedtelling og lønningsdatoene for de neste seks månedene."
+    }
+  },
   "rules": {
     "fixed": "{cname} er {d}. {month} hvert år. Datoen er alltid den samme, men ukedagen endrer seg fra år til år.",
     "nth": "{cname} er {ord} {weekday} i {month}, så datoen endrer seg fra år til år.",
