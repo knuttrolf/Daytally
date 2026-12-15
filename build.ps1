@@ -92,6 +92,12 @@ $adsHead = ''
 if ($config.adsenseClient) {
     $adsHead = '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=' + (Enc $config.adsenseClient) + '" crossorigin="anonymous"></script>'
 }
+if ($config.googleSiteVerification) {
+    # Accept either just the code or the whole <meta ...> tag Google shows
+    $gsv = [string]$config.googleSiteVerification
+    $m = [regex]::Match($gsv, 'content="([^"]+)"'); if ($m.Success) { $gsv = $m.Groups[1].Value }
+    $adsHead += "`n" + '<meta name="google-site-verification" content="' + (Enc $gsv.Trim()) + '">'
+}
 
 $shell = @'
 <!DOCTYPE html>
